@@ -1,0 +1,9 @@
+#Seccion{
+    width:200px ;
+    height: 50px;
+    background-color: cyan;
+}
+kbd{
+    font-family: monospace;
+    color: blueviolet;
+}
